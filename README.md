@@ -16,3 +16,9 @@ I want to contribute to Python projects.
 ## Branch Practice
 
 This change was created on feature-practice.
+
+## Day 5 - Pull Request Practice
+
+- Created a dedicated feature branch.
+- Practicing the open-source contribution workflow.
+- Learning how to submit Pull Requests.
